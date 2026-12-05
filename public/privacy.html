@@ -18,12 +18,13 @@
   nav { padding: 18px 0; border-bottom: 1px solid var(--line); }
   nav a { text-decoration: none; color: var(--fg); font-weight: 600; }
 </style>
+<script defer src="https://pano.fonistan.com/s.js" data-site="flowdeck"></script>
 </head>
 <body>
 <main>
   <nav><a href="/">Flowdeck</a></nav>
   <h1>Privacy Policy</h1>
-  <p class="muted">Last updated: 13 November 2026</p>
+  <p class="muted">Last updated: 5 December 2026</p>
   <h2>What Flowdeck is</h2>
   <p>Flowdeck is a monitoring dashboard for people who manage Webflow sites. It connects to Webflow with the permissions you grant, checks your sites from the outside, and emails you alerts and summaries. This policy explains what it stores and why.</p>
   <h2>Webflow access</h2>
@@ -38,10 +39,13 @@
   </ul>
   <h2>Client report links</h2>
   <p>A report link is public to anyone who has it, shows aggregated numbers only, and is marked not to be indexed by search engines. Create a new link at any time to invalidate the old one.</p>
+  <h2>Website visits</h2>
+  <p>The public pages of this website (not the dashboard) count visits with Silit Labs' own counter, without cookies. It adds each page view to daily totals: the page, where the visit came from, the country and the device type. To count one person once a day, the IP address and browser details are turned into a short code with a secret key that changes every day. The IP address is not stored and the code is deleted within two days.</p>
   <h2>Third parties</h2>
   <ul>
     <li>Webflow (the sites and the API).</li>
     <li>Vercel (hosting) and Upstash (database).</li>
+    <li>Cloudflare (runs the visit counter on the public pages).</li>
     <li>Resend (email delivery).</li>
     <li>Polar (payments, for paid plans). Card details go directly to Polar; Flowdeck only stores your plan, subscription status, renewal date and the Polar customer and subscription IDs.</li>
     <li>cron-job.org (schedules the checks).</li>
